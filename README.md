@@ -1,8 +1,62 @@
-# Adaptive Motion Graphics & Prompt-Motion 스킬 패키지
+<div align="center">
 
-이 패키지는 사용자가 **어떤 주제를 제시하든 그에 가장 어울리는 기획과 비트 구성을 도출**하고, [prompt-motion.com](https://prompt-motion.com/)의 최고 인기 쇼릴 및 론칭 영상 수준의 **초고품질 마스터 프롬프트를 자동 작성**하며, **스튜디오급 60fps React/Remotion 코드로 직결**해내는 완성형 모션 그래픽 에이전트 스킬입니다.
+![Motion Graphics Skill Banner](./docs/assets/banner.svg)
+
+# Motion Graphics Skill
+
+**React / Remotion 4.x 기반 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬**  
+*Adaptive Motion Graphics Planning & Remotion 4.x 60fps Code Generation Agent Skill*
+
+![Remotion](https://img.shields.io/badge/Remotion-4.x_60fps-0B84F3?style=flat-square&logo=react&logoColor=white) ![Skill](https://img.shields.io/badge/Skill-Agent_Skill_Package-9333EA?style=flat-square) ![Output](https://img.shields.io/badge/Output-Storyboard_&_MP4_Code-DB2777?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-9333EA?style=flat-square)](./LICENSE)
+
+[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
+</div>
 
 ---
+
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="주제 적응형 비트 · 스토리보드 기획" />
+      <strong>주제 적응형 비트 · 스토리보드 기획</strong><br/><br/>
+      브랜드 필름, 제품 런칭, 쇼츠·릴스, 설명 영상 등 주제에 맞는 씬 리듬과 시각적 훅을 체계적으로 설계합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="스튜디오급 모션 물리 & 타이포그래피 규칙" />
+      <strong>스튜디오급 모션 물리 & 타이포그래피 규칙</strong><br/><br/>
+      Remotion `spring()` 물리 곡선, 프레임 정밀 시퀀싱, 고대비 에디토리얼 타이포그래피 베스트 프랙티스를 내장했습니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="Prompt-Motion 마스터 프롬프트 연동" />
+      <strong>Prompt-Motion 마스터 프롬프트 연동</strong><br/><br/>
+      단일 아이디어 입력에서 구조화된 마스터 프롬프트와 실행 가능한 React/Remotion 컴포넌트 코드를 일관되게 도출합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="즉시 주입 가능한 모듈형 레퍼런스·리소스" />
+      <strong>즉시 주입 가능한 모듈형 레퍼런스·리소스</strong><br/><br/>
+      `SKILL.md`, `references/`, `resources/` 표준 구조로 다양한 AI 코딩 에이전트에 바로 장착해 재사용합니다.
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![Motion Graphics Skill Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 🎯 4대 핵심 역량 (Core Superpowers)
 
