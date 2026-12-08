@@ -7,9 +7,9 @@
 **React / Remotion 4.x 기반 60fps 모션 그래픽 기획 · 마스터 프롬프트 · 코드 자동 생성 에이전트 스킬**  
 *Adaptive Motion Graphics Planning & Remotion 4.x 60fps Code Generation Agent Skill*
 
-![Remotion](https://img.shields.io/badge/Remotion-4.x_60fps-0B84F3?style=flat-square&logo=react&logoColor=white) ![Skill](https://img.shields.io/badge/Skill-Agent_Skill_Package-9333EA?style=flat-square) ![Output](https://img.shields.io/badge/Output-Storyboard_&_MP4_Code-DB2777?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-9333EA?style=flat-square)](./LICENSE)
+![Remotion](https://img.shields.io/badge/Remotion-4.x_60fps-0B84F3?style=flat-square&logo=react&logoColor=white) ![Skill](https://img.shields.io/badge/Skill-Agent_Skill_Package-9333EA?style=flat-square) ![Output](https://img.shields.io/badge/Output-Storyboard_%26_MP4_Code-DB2777?style=flat-square) [![License: MIT](https://img.shields.io/badge/License-MIT-9333EA?style=flat-square)](./LICENSE)
 
-[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-빠른-시작--렌더링-cli) · [📁 프로젝트 구조](#-디렉토리-구조--레퍼런스-색인)
 
 </div>
 
@@ -27,7 +27,7 @@
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="스튜디오급 모션 물리 & 타이포그래피 규칙" />
       <strong>스튜디오급 모션 물리 & 타이포그래피 규칙</strong><br/><br/>
-      Remotion `spring()` 물리 곡선, 프레임 정밀 시퀀싱, 고대비 에디토리얼 타이포그래피 베스트 프랙티스를 내장했습니다.
+      Remotion <code>spring()</code> 물리 곡선, 프레임 정밀 시퀀싱, 고대비 에디토리얼 타이포그래피 베스트 프랙티스를 내장했습니다.
     </td>
   </tr>
   <tr>
@@ -39,14 +39,14 @@
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="즉시 주입 가능한 모듈형 레퍼런스·리소스" />
       <strong>즉시 주입 가능한 모듈형 레퍼런스·리소스</strong><br/><br/>
-      `SKILL.md`, `references/`, `resources/` 표준 구조로 다양한 AI 코딩 에이전트에 바로 장착해 재사용합니다.
+      <code>SKILL.md</code>, <code>references/</code>, <code>resources/</code> 표준 구조로 다양한 AI 코딩 에이전트에 바로 장착해 재사용합니다.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 🎯 4대 핵심 역량 (Core Superpowers)
 
